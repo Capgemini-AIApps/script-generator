@@ -43,7 +43,7 @@
   "devDependencies": {
     "@angular-devkit/core": "^20.3.5",
     "@angular/build": "^20.3.5",
-    "@angular/cli": "^20.3.5",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^20.3.5",
     "@playwright/test": "^1.56.1",
     "@types/jasmine": "~5.1.0",
